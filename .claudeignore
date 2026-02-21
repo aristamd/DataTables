@@ -1,0 +1,36 @@
+# PHP
+vendor/
+var/
+cache/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+storage/logs/
+bootstrap/cache/
+.php_cs.cache
+.phpunit.result.cache
+*.phar
+public/build/
+public/hot/
+# Node
+node_modules/
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+coverage/
+*.min.js
+*.min.css
+.turbo/
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
